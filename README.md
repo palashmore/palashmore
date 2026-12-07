@@ -31,7 +31,7 @@
 
 ---
 
-<img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Palash.">
+<img src="assets/title-about.svg?v=2" width="100%" alt="01 About — Hello, I'm Palash.">
 
 <a id="-about"></a>
 <img src="assets/about-intro.svg" width="100%" alt="Profile Highlights: Palash More, Software Developer with 5+ Years of Experience at Excellon Software">
@@ -65,7 +65,7 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 
 ---
 
-<img src="assets/title-recognition.svg" width="100%" alt="02 Recognition — Proof, on the record.">
+<img src="assets/title-recognition.svg?v=2" width="100%" alt="02 Recognition — Proof, on the record.">
 
 <a id="-recognition"></a>
 <img src="assets/impact-motif.svg" width="100%" alt="Verified Impact & Metrics: Multitasker Award, Tier-1 OEM Scope, 5+ Years, 50% Speedup, 99% Bug-Free, 90% Automation, 8.13 CGPA">
@@ -82,7 +82,7 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 
 ---
 
-<img src="assets/title-work.svg" width="100%" alt="03 Selected work — Products, not assignments.">
+<img src="assets/title-work.svg?v=2" width="100%" alt="03 Selected work — Products, not assignments.">
 
 <a id="-selected-work"></a>
 <a href="https://github.com/palashmore/DWPTS">
@@ -153,7 +153,7 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 ---
 
-<img src="assets/title-toolkit.svg" width="100%" alt="04 Toolkit — The tools I reach for.">
+<img src="assets/title-toolkit.svg?v=2" width="100%" alt="04 Toolkit — The tools I reach for.">
 
 <a id="-toolkit"></a>
 <table>
@@ -216,7 +216,7 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 ---
 
-<img src="assets/title-activity.svg" width="100%" alt="05 Activity — Shipping in public.">
+<img src="assets/title-activity.svg?v=2" width="100%" alt="05 Activity — Shipping in public.">
 
 <a id="-activity"></a>
 
@@ -244,7 +244,7 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 ---
 
-<img src="assets/title-connect.svg" width="100%" alt="06 Connect — Let's build something exceptional.">
+<img src="assets/title-connect.svg?v=2" width="100%" alt="06 Connect — Let's build something exceptional.">
 
 <a id="-connect"></a>
 <p align="center">
