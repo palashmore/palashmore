@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <sub>🛠️ <b>Now (Dec 2026):</b> hardening CentralAuth for multi-tenant SSO · profiling SQL Server hot paths in the DMS · writing up the <a href="writing/sql-execution-plans-halved-page-loads.md">page-load case study</a></sub>
+</p>
+
+<p align="center">
   <a href="https://palash-portfolio-delta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-palash--portfolio-512BD4?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=vercel" alt="Portfolio website"></a>
   <a href="https://linkedin.com/in/palash-more"><img src="https://img.shields.io/badge/LinkedIn-palash--more-0A66C2?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=linkedin" alt="LinkedIn profile"></a>
   <a href="mailto:palash123more@gmail.com"><img src="https://img.shields.io/badge/Email-palash123more@gmail.com-EA4335?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=gmail" alt="Email"></a>
@@ -71,7 +75,7 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 | Milestone | What it took |
 |:---|:---|
 | 🏆 **Multitasker &amp; Extra Mile Award** | Delivered across 5+ concurrent product tracks ahead of deadline without dropping quality. |
-| ⚡ **50% faster page loads** | Profiled SQL Server execution plans, rewrote hot stored procedures and reworked backend caching. |
+| ⚡ **50% faster page loads** | Profiled SQL Server execution plans, rewrote hot stored procedures and reworked backend caching. [Read the write-up →](writing/sql-execution-plans-halved-page-loads.md) |
 | 🛡️ **99% bug-free module delivery** | Unit tests, automated verification and architectural peer review on every release. |
 | ⚙️ **90% of manual operations automated** | Transactional DB → Kafka event pipelines → WhatsApp Business API customer notifications, end to end. |
 | 🚗 **Tier-1 OEM production scope** | CDMS, sales pipelines and EV telemetry platforms live for Ford, Bajaj, TVS, Altigreen, Lectrix, Matter, CLPL and Moto Drive. |
@@ -210,6 +214,7 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 <a id="-activity"></a>
 ### 📊 Activity
+<!-- Stats cards use the public github-readme-stats instance, which rate-limits. To self-host: deploy https://github.com/anuraghazra/github-readme-stats to Vercel with a PAT_1 secret, then replace github-readme-stats.vercel.app below with your domain. -->
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=palashmore&show_icons=true&hide_rank=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=A78BFA&text_color=adbac7&icon_color=512BD4&custom_title=GitHub%20Activity" height="165" alt="GitHub stats for palashmore" />
@@ -227,6 +232,10 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 <p align="center">
   <a href="https://github.com/palashmore"><img src="https://ghchart.rshah.org/512BD4/palashmore" width="100%" alt="Contribution calendar for palashmore" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/palashmore/palashmore/output/github-snake.svg" width="100%" alt="Contribution snake for palashmore" />
 </p>
 
 ---
