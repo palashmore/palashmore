@@ -219,12 +219,11 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 <img src="assets/title-activity.svg" width="100%" alt="05 Activity — Shipping in public.">
 
 <a id="-activity"></a>
-<!-- Stats cards use the public github-readme-stats instance, which rate-limits. To self-host: deploy https://github.com/anuraghazra/github-readme-stats to Vercel with a PAT_1 secret, then replace github-readme-stats.vercel.app below with your domain. -->
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=palashmore&show_icons=true&hide_rank=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=A78BFA&text_color=adbac7&icon_color=512BD4&custom_title=GitHub%20Activity" height="165" alt="GitHub stats for palashmore" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=palashmore&theme=github_dark" height="190" alt="GitHub stats for palashmore" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=palashmore&layout=compact&hide_border=true&border_radius=12&bg_color=0D1117&title_color=A78BFA&text_color=adbac7&langs_count=6&hide=hack,css,html" height="165" alt="Top languages for palashmore" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=palashmore&theme=github_dark" height="190" alt="Repositories per language for palashmore" />
 </p>
 
 <p align="center">
