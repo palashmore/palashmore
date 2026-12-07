@@ -117,7 +117,7 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 <p align="center"><sub>TypeScript · Supabase Auth · OAuth 2.1 authorization code + PKCE S256 · OIDC · zero-trust isolation per client app</sub></p>
 
 <a href="https://github.com/palashmore/home-expence">
-  <img src="assets/project-homeexpense.svg" width="100%" alt="Home Expense: multi-household financial management PWA with staff payroll, push notifications, RBAC and 450+ audit checks">
+  <img src="assets/project-homeexpense.svg?v=2" width="100%" alt="Home Expense: multi-household financial management PWA with staff payroll, push notifications, RBAC and 450+ audit checks">
 </a>
 
 <p align="center">
@@ -127,7 +127,7 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 <p align="center"><sub>Node.js · vanilla JS · installable PWA · scrypt auth · web push · durable sync via GitHub Gist · 9 test suites</sub></p>
 
 <a href="https://github.com/palashmore/nofollow-web">
-  <img src="assets/project-nofollow.svg" width="100%" alt="NoFollow Web: local-only tool that drives your own logged-in browser to find Instagram non-followers and cancel pending requests">
+  <img src="assets/project-nofollow.svg?v=2" width="100%" alt="NoFollow Web: local-only tool that drives your own logged-in browser to find Instagram non-followers and cancel pending requests">
 </a>
 
 <p align="center">

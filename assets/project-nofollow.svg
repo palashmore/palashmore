@@ -39,7 +39,7 @@
     <rect x="700" width="500" height="370" fill="url(#p6-grid)"/>
     <rect width="1200" height="370" fill="url(#p6-glow)"/>
     <g class="p6-in p6-d1">
-      <text class="p6-mono" x="56" y="60" font-size="12" letter-spacing="2.6" fill="#38BDF8">06 · TOOLING · LOCAL BROWSER AUTOMATION · 2026</text>
+      <text class="p6-mono" x="56" y="60" font-size="12" letter-spacing="2.6" fill="#38BDF8">05 · TOOLING · LOCAL BROWSER AUTOMATION · 2026</text>
       <text class="p6-serif" x="54" y="122" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#F0F6FC">NoFollow Web</text>
       <text class="p6-sans" x="56" y="162" font-size="16.5" fill="#8B949E">Find who doesn&#x27;t follow you back &amp; cancel stale requests, from your own browser.</text>
       <text class="p6-mono" x="56" y="196" font-size="12" fill="#A78BFA"><tspan fill="#38BDF8">BUILT ›</tspan> Runs in your own logged-in browser; one account at a time, pauses on any warning</text>

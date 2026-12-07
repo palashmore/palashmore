@@ -39,7 +39,7 @@
     <rect x="700" width="500" height="370" fill="url(#p5-grid)"/>
     <rect width="1200" height="370" fill="url(#p5-glow)"/>
     <g class="p5-in p5-d1">
-      <text class="p5-mono" x="56" y="60" font-size="12" letter-spacing="2.6" fill="#38BDF8">05 · FINANCE · MULTI-HOUSEHOLD PWA · 2026</text>
+      <text class="p5-mono" x="56" y="60" font-size="12" letter-spacing="2.6" fill="#38BDF8">04 · FINANCE · MULTI-HOUSEHOLD PWA · 2026</text>
       <text class="p5-serif" x="54" y="122" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#F0F6FC">Home Expense</text>
       <text class="p5-sans" x="56" y="162" font-size="16.5" fill="#8B949E">Household financial command center: expenses, staff payroll &amp; alerts, per home.</text>
       <text class="p5-mono" x="56" y="196" font-size="12" fill="#A78BFA"><tspan fill="#38BDF8">BUILT ›</tspan> Node.js API + vanilla-JS PWA; scrypt auth, RBAC, web push, Gist-backed sync</text>
