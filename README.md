@@ -126,24 +126,24 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 </p>
 <p align="center"><sub>TypeScript · installable PWA · forecast uncertainty bands (±2 to ±5 days) · sub-10-second daily logging · encrypted notes · clinical reports</sub></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/palashmore/home-expence"><b>Home Expense</b></a><br />
-      <sub>Multi-household financial management with staff payroll, push notifications, RBAC and 450+ audit checks</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=stack&message=Node.js%20%7C%20Vanilla%20JS%20%7C%20PWA&labelColor=339933&color=111827" alt="stack Node.js Vanilla JS PWA" /><br />
-      <sub>scrypt auth · durable sync via GitHub Gist · 9 test suites</sub><br /><br />
-      <a href="https://home-expence-pink.vercel.app"><img src="https://img.shields.io/badge/Live-home--expence.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live"></a>
-      <a href="https://github.com/palashmore/home-expence"><img src="https://img.shields.io/badge/Repository-home--expence-238636?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/palashmore/nofollow-web"><b>NoFollow Web</b></a><br />
-      <sub>Local-only desktop tool that drives your own logged-in browser to find Instagram non-followers and cancel pending requests; pauses on any platform warning, never retries</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=stack&message=JavaScript%20%7C%20Browser%20automation&labelColor=F7DF1E&color=111827" alt="stack JavaScript Browser automation" /><br /><br />
-      <a href="https://github.com/palashmore/nofollow-web"><img src="https://img.shields.io/badge/Repository-nofollow--web-238636?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/palashmore/home-expence">
+  <img src="assets/project-homeexpense.svg" width="100%" alt="Home Expense: multi-household financial management PWA with staff payroll, push notifications, RBAC and 450+ audit checks">
+</a>
+
+<p align="center">
+  <a href="https://home-expence-pink.vercel.app"><img src="https://img.shields.io/badge/Live-home--expence.vercel.app-10B981?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=vercel" alt="Live"></a>
+  <a href="https://github.com/palashmore/home-expence"><img src="https://img.shields.io/badge/Repository-home--expence-238636?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=github" alt="Repository"></a>
+</p>
+<p align="center"><sub>Node.js · vanilla JS · installable PWA · scrypt auth · web push · durable sync via GitHub Gist · 9 test suites</sub></p>
+
+<a href="https://github.com/palashmore/nofollow-web">
+  <img src="assets/project-nofollow.svg" width="100%" alt="NoFollow Web: local-only tool that drives your own logged-in browser to find Instagram non-followers and cancel pending requests">
+</a>
+
+<p align="center">
+  <a href="https://github.com/palashmore/nofollow-web"><img src="https://img.shields.io/badge/Repository-nofollow--web-238636?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=github" alt="Repository"></a>
+</p>
+<p align="center"><sub>JavaScript · runs on your PC in your own browser session · one account at a time · pauses on any Instagram warning, never retries or bypasses a block</sub></p>
 
 <sub>
 Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumerProject</a> (Kafka consumer-group reference) ·
