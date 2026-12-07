@@ -221,6 +221,14 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
   <img src="https://streak-stats.demolab.com?user=palashmore&theme=transparent&hide_border=true&ring=512BD4&fire=512BD4&currStreakLabel=512BD4&sideLabels=adbac7&dates=adbac7&currStreakNum=adbac7&sideNums=adbac7" height="165" alt="GitHub streak stats for palashmore" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=palashmore&theme=github_dark" width="100%" alt="Contribution activity graph for palashmore" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/palashmore"><img src="https://ghchart.rshah.org/512BD4/palashmore" width="100%" alt="Contribution calendar for palashmore" /></a>
+</p>
+
 ---
 
 <img src="assets/title-connect.svg" width="100%" alt="05 Connect — Let's build something exceptional.">
