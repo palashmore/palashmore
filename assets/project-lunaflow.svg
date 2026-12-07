@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="p4-t">
+  <title id="p4-t">LunaFlow: Cycle forecasting, symptom journaling &amp; supply tracking that stays on your device.</title>
+  <defs>
+    <linearGradient id="p4-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#070A0E"/>
+    </linearGradient>
+    <radialGradient id="p4-glow" cx="80%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#DB2777" stop-opacity=".55"/><stop offset="1" stop-color="#161B22" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p4-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#512BD4" stroke-opacity=".09"/>
+    </pattern>
+    <filter id="p4-glowf" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="p4-clip"><rect width="1200" height="370" rx="18"/></clipPath>
+    <linearGradient id="p4-trace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset=".45" stop-color="#A78BFA"/><stop offset="1" stop-color="#512BD4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .p4-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .p4-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .p4-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .p4-in { animation: p4-in 1.2s cubic-bezier(.16,1,.3,1) both; }
+    .p4-d1 { animation-delay: .15s; } .p4-d2 { animation-delay: .4s; }
+    .p4-chip { animation: p4-chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    @keyframes p4-chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .p4-draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: p4-draw 2s cubic-bezier(.65,0,.35,1) .5s forwards; }
+    @keyframes p4-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes p4-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p4-in, .p4-chip { animation: none; } .p4-draw { animation: none; stroke-dashoffset: 0; } }
+    .p4-trace { stroke-dasharray: 564 3136; stroke-dashoffset: 3700; animation: p4-trace 7s linear infinite; }
+    @keyframes p4-trace { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p4-trace { display: none; } }
+  </style>
+  <g clip-path="url(#p4-clip)">
+    <rect width="1200" height="370" fill="url(#p4-bg)"/>
+    <rect x="700" width="500" height="370" fill="url(#p4-grid)"/>
+    <rect width="1200" height="370" fill="url(#p4-glow)"/>
+    <g class="p4-in p4-d1">
+      <text class="p4-mono" x="56" y="60" font-size="12" letter-spacing="2.6" fill="#38BDF8">04 · HEALTH · PRIVACY-FIRST PWA · 2026</text>
+      <text class="p4-serif" x="54" y="122" font-size="50" font-weight="300" letter-spacing="-1.5" fill="#F0F6FC">LunaFlow</text>
+      <text class="p4-sans" x="56" y="162" font-size="16.5" fill="#8B949E">Cycle forecasting, symptom journaling &amp; supply tracking that stays on your device.</text>
+      <text class="p4-mono" x="56" y="196" font-size="12" fill="#A78BFA"><tspan fill="#38BDF8">BUILT ›</tspan> Installable PWA; forecast engine with uncertainty bands, encrypted notes, clinical reports</text>
+      <line class="p4-draw" x1="56" y1="222" x2="680" y2="222" stroke="#30363D" stroke-opacity=".8"/>
+      <g transform="translate(56 262)"><text class="p4-serif" font-size="34" font-weight="300" fill="#F0F6FC">±2–5 d</text><text class="p4-sans" y="24" font-size="12.5" fill="#8B949E">forecast uncertainty band</text></g>
+      <g transform="translate(261 262)"><text class="p4-serif" font-size="34" font-weight="300" fill="#F0F6FC">&lt; 10 s</text><text class="p4-sans" y="24" font-size="12.5" fill="#8B949E">daily log, start to save</text></g>
+      <g transform="translate(466 262)"><text class="p4-serif" font-size="34" font-weight="300" fill="#F0F6FC">Offline</text><text class="p4-sans" y="24" font-size="12.5" fill="#8B949E">PWA, local-first data</text></g>
+<g class="p1-chip" style="animation-delay:1.00s"><rect x="56" y="312" width="104" height="26" rx="13" fill="#161B22" stroke="#512BD4" stroke-opacity=".5"/><text class="p1-mono" x="108" y="329" text-anchor="middle" font-size="11" fill="#A78BFA">TypeScript</text></g>
+      <g class="p1-chip" style="animation-delay:1.12s"><rect x="168" y="312" width="60" height="26" rx="13" fill="#161B22" stroke="#512BD4" stroke-opacity=".5"/><text class="p1-mono" x="198" y="329" text-anchor="middle" font-size="11" fill="#A78BFA">PWA</text></g>
+      <g class="p1-chip" style="animation-delay:1.24s"><rect x="236" y="312" width="134" height="26" rx="13" fill="#161B22" stroke="#512BD4" stroke-opacity=".5"/><text class="p1-mono" x="303" y="329" text-anchor="middle" font-size="11" fill="#A78BFA">Service Worker</text></g>
+      <g class="p1-chip" style="animation-delay:1.36s"><rect x="378" y="312" width="142" height="26" rx="13" fill="#161B22" stroke="#512BD4" stroke-opacity=".5"/><text class="p1-mono" x="449" y="329" text-anchor="middle" font-size="11" fill="#A78BFA">Encrypted notes</text></g>
+      <g class="p1-chip" style="animation-delay:1.48s"><rect x="528" y="312" width="73" height="26" rx="13" fill="#161B22" stroke="#512BD4" stroke-opacity=".5"/><text class="p1-mono" x="564" y="329" text-anchor="middle" font-size="11" fill="#A78BFA">Vercel</text></g>
+    </g>
+    <!-- Right Diagram: Architecture nodes with animated packet -->
+    <g class="p4-in p4-d2"><g transform="translate(0 35)">
+      <g transform="translate(740 35)" class="p4-mono" font-size="12" text-anchor="middle">
+        <text x="12" y="20" text-anchor="start" font-size="10" letter-spacing="2.2" fill="#8B949E">LOG · FORECAST · REPORT</text>
+        <path d="M12 120 H60" stroke="#38BDF8" stroke-opacity=".5"/>
+        <path class="p4-draw" d="M170 120 C 220 120, 230 64, 280 64" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+        <path d="M170 120 C 220 120, 230 176, 280 176" fill="none" stroke="#A78BFA" stroke-opacity=".5" stroke-dasharray="4 6"/>
+        <rect x="60" y="98" width="110" height="44" rx="22" fill="#161B22" stroke="#512BD4" stroke-opacity=".7"/>
+        <text x="115" y="125" fill="#F0F6FC">Daily log</text>
+        <rect x="280" y="42" width="126" height="44" rx="22" fill="#241B44" stroke="#38BDF8"/>
+        <text x="343" y="69" fill="#F0F6FC">Forecast engine</text>
+        <rect x="280" y="154" width="126" height="44" rx="22" fill="#161B22" stroke="#30363D"/>
+        <text x="343" y="181" fill="#8B949E">Clinical report</text>
+        <circle r="4.5" fill="#38BDF8" filter="url(#p4-glowf)">
+          <animateMotion dur="3.4s" repeatCount="indefinite" path="M12 120 H115 C 200 120, 230 64, 343 64" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+        </circle>
+        <text x="12" y="240" text-anchor="start" font-size="10" letter-spacing="1.4" fill="#8B949E">low-stock alerts · TSS education · export for your clinician</text>
+      </g>
+    </g></g>
+    <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#30363D" stroke-opacity=".4"/>
+    <rect class="p4-trace" style="animation-delay:-1.7s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p4-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

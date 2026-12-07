@@ -106,23 +106,27 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 </p>
 <p align="center"><sub>React 19 · NSE / Nifty 50 order-flow, Smart Money Concepts order blocks and options-chain OI buildup · Dockerized</sub></p>
 
+<a href="https://github.com/palashmore/centralauth">
+  <img src="assets/project-centralauth.svg" width="100%" alt="CentralAuth: Central OAuth 2.1 and OpenID Connect identity provider with single sign-on across web, mobile and backend apps">
+</a>
+
+<p align="center">
+  <a href="https://centralauth.vercel.app"><img src="https://img.shields.io/badge/Live-centralauth.vercel.app-0284C7?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=vercel" alt="Live"></a>
+  <a href="https://github.com/palashmore/centralauth"><img src="https://img.shields.io/badge/Repository-centralauth-238636?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=github" alt="Repository"></a>
+</p>
+<p align="center"><sub>TypeScript · Supabase Auth · OAuth 2.1 authorization code + PKCE S256 · OIDC · zero-trust isolation per client app</sub></p>
+
+<a href="https://github.com/palashmore/lunaflow">
+  <img src="assets/project-lunaflow.svg" width="100%" alt="LunaFlow: privacy-first menstrual health PWA with cycle forecasting, symptom journaling and supply tracking">
+</a>
+
+<p align="center">
+  <a href="https://lunaflow-cyan.vercel.app"><img src="https://img.shields.io/badge/Live-lunaflow.vercel.app-DB2777?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=vercel" alt="Live"></a>
+  <a href="https://github.com/palashmore/lunaflow"><img src="https://img.shields.io/badge/Repository-lunaflow-238636?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=github" alt="Repository"></a>
+</p>
+<p align="center"><sub>TypeScript · installable PWA · forecast uncertainty bands (±2 to ±5 days) · sub-10-second daily logging · encrypted notes · clinical reports</sub></p>
+
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/palashmore/centralauth"><b>CentralAuth</b></a><br />
-      <sub>Centralized OAuth 2.1 / OpenID Connect identity provider on Supabase Auth: single sign-on, PKCE, zero-trust app isolation across web, mobile and backend clients</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=stack&message=TypeScript%20%7C%20Supabase%20%7C%20OAuth%202.1&labelColor=3178C6&color=111827" alt="stack TypeScript Supabase OAuth 2.1" /><br /><br />
-      <a href="https://centralauth.vercel.app"><img src="https://img.shields.io/badge/Live-centralauth.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live"></a>
-      <a href="https://github.com/palashmore/centralauth"><img src="https://img.shields.io/badge/Repository-centralauth-238636?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/palashmore/lunaflow"><b>LunaFlow</b></a><br />
-      <sub>Privacy-first menstrual health PWA: cycle forecasting with uncertainty intervals, sub-10-second daily logging, supply tracking and clinical reports</sub><br />
-      <img src="https://img.shields.io/static/v1?style=for-the-badge&label=stack&message=TypeScript%20%7C%20PWA&labelColor=3178C6&color=111827" alt="stack TypeScript PWA" /><br /><br />
-      <a href="https://lunaflow-cyan.vercel.app"><img src="https://img.shields.io/badge/Live-lunaflow.vercel.app-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live"></a>
-      <a href="https://github.com/palashmore/lunaflow"><img src="https://img.shields.io/badge/Repository-lunaflow-238636?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/palashmore/home-expence"><b>Home Expense</b></a><br />
@@ -212,8 +216,9 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 ---
 
+<img src="assets/title-activity.svg" width="100%" alt="05 Activity — Shipping in public.">
+
 <a id="-activity"></a>
-### 📊 Activity
 <!-- Stats cards use the public github-readme-stats instance, which rate-limits. To self-host: deploy https://github.com/anuraghazra/github-readme-stats to Vercel with a PAT_1 secret, then replace github-readme-stats.vercel.app below with your domain. -->
 
 <p align="center">
@@ -240,7 +245,7 @@ Also: <a href="https://github.com/palashmore/kafkaConsumerProject">kafkaConsumer
 
 ---
 
-<img src="assets/title-connect.svg" width="100%" alt="05 Connect — Let's build something exceptional.">
+<img src="assets/title-connect.svg" width="100%" alt="06 Connect — Let's build something exceptional.">
 
 <a id="-connect"></a>
 <p align="center">
