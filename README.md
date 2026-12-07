@@ -116,16 +116,6 @@ Entity Framework Core, gRPC and SQL Server**, with **Kafka** carrying events bet
 </p>
 <p align="center"><sub>TypeScript · Supabase Auth · OAuth 2.1 authorization code + PKCE S256 · OIDC · zero-trust isolation per client app</sub></p>
 
-<a href="https://github.com/palashmore/lunaflow">
-  <img src="assets/project-lunaflow.svg" width="100%" alt="LunaFlow: privacy-first menstrual health PWA with cycle forecasting, symptom journaling and supply tracking">
-</a>
-
-<p align="center">
-  <a href="https://lunaflow-cyan.vercel.app"><img src="https://img.shields.io/badge/Live-lunaflow.vercel.app-DB2777?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=vercel" alt="Live"></a>
-  <a href="https://github.com/palashmore/lunaflow"><img src="https://img.shields.io/badge/Repository-lunaflow-238636?style=for-the-badge&labelColor=0D1117&logoColor=white&logo=github" alt="Repository"></a>
-</p>
-<p align="center"><sub>TypeScript · installable PWA · forecast uncertainty bands (±2 to ±5 days) · sub-10-second daily logging · encrypted notes · clinical reports</sub></p>
-
 <a href="https://github.com/palashmore/home-expence">
   <img src="assets/project-homeexpense.svg" width="100%" alt="Home Expense: multi-household financial management PWA with staff payroll, push notifications, RBAC and 450+ audit checks">
 </a>
